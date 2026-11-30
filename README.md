@@ -1,7 +1,7 @@
 
 - 🔭 I’m currently a student at KTH 
 - 🌱 I’m currently learning PyTorch!
-- - 📫 How to reach me: jdanestad@gmail.com
+- 📫 How to reach me: jdanestad@gmail.com
 
 
 <!--
