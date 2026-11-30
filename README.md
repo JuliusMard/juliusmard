@@ -1,5 +1,6 @@
+My name is Julius, and I'm a student at KTH interested in all things Python, Data Science, and Machine Learning!
 
-- 🔭 I’m currently a student at KTH 
+- 🔭 I’m currently working on [jarvis-voice](https://github.com/JuliusMard/jarvis-voice) building my own model using PyTorch to recognize my own voice in different languages!
 - 🌱 I’m currently learning PyTorch!
 - 📫 How to reach me: jdanestad@gmail.com
 
