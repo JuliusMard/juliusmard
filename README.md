@@ -1,7 +1,5 @@
-## Hi there 👋
 
-
-- 🔭 I’m currently working on my voice recognition repo! 
+- 🔭 I’m currently a student at KTH 
 - 🌱 I’m currently learning PyTorch!
 - - 📫 How to reach me: jdanestad@gmail.com
 
