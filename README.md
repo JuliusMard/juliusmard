@@ -1,5 +1,11 @@
 ## Hi there 👋
 
+
+- 🔭 I’m currently working on my voice recognition repo! 
+- 🌱 I’m currently learning PyTorch!
+- - 📫 How to reach me: jdanestad@gmail.com
+
+
 <!--
 **JuliusMard/juliusmard** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
